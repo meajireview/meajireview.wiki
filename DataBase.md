@@ -1,1 +1,26 @@
 # DataBase
+
+## User
+|              | id          | password    | name        |
+| -------------| ------------|-------------| ------------|
+|              | PK          |             |             |
+| datatype     | varchar(50) | varchar(20) | varchar(10) |
+| NULL         | not null    |             |             |
+|Auto_increment|             |             |             |
+
+## Menu
+|              | name        | price       | Shop_id                      |
+| -------------| ------------|-------------| -----------------------------|
+|              | PK          |             | foreign key REFERENCES (SHOP)|
+| datatype     | varchar(50) | varchar(20) |                              |
+| NULL         | not null    |             |                              |
+|Auto_increment|             |             |                              |
+
+## Shop
+|              | id          | name        | phone       |delivery   | open      |
+| -------------| ------------|-------------| ------------|-----------|-----------|
+|              | PK          |             |             |           |           |
+| datatype     | int         | varchar(20) | varchar(15) |bool       |varchar(20)|
+| NULL         | not null    |  not null   |             |           |           |
+|Auto_increment|    true     |             |             |           |           |
+
