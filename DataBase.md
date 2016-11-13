@@ -25,10 +25,10 @@
 | Auto_increment |             |             |                               |
 
 ## Shop
-|                | id          | name        | phone       | delivery   | open       | category_name  |
-| ---------------| ------------|-------------| ------------|------------|------------|----------------|
-|                | PK          |             |             |            |            |                |
-| datatype       | int         | varchar(20) | varchar(15) | bool       | varchar(20)| varchar(20)    |
-| NULL           | not null    | not null    |             |            |            | not null       |
-| Auto_increment | true        |             |             |            |            |                |
+|                | id          | name        | phone       | delivery   | open       | category_name                 |
+| ---------------| ------------|-------------| ------------|------------|------------|-------------------------------|
+|                | PK          |             |             |            |            | foreign key REFERENCES (SHOP) |
+| datatype       | int         | varchar(20) | varchar(15) | bool       | varchar(20)| varchar(20)                   |
+| NULL           | not null    | not null    |             |            |            | not null                      |
+| Auto_increment | true        |             |             |            |            |                               |
 
