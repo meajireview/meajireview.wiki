@@ -1,12 +1,20 @@
 # DataBase
 
+## Category
+|              | id          | cartegory   |
+| -------------| ------------|-------------|
+|              | PK          |             |
+| datatype     | varchar(50) | varchar(20) |
+| NULL         | not null    |             |
+|Auto_increment| true        |             |
+
 ## User
 |              | id          | password    | name        |
 | -------------| ------------|-------------| ------------|
 |              | PK          |             |             |
 | datatype     | varchar(50) | varchar(20) | varchar(10) |
 | NULL         | not null    |             |             |
-|Auto_increment|             |             |             |
+|Auto_increment| true        |             |             |
 
 ## Menu
 |              | name        | price       | Shop_id                      |
