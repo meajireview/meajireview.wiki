@@ -9,12 +9,12 @@
 | Auto_increment | true        |             |
 
 ## User
-|                | id          | password    | name        |
-| ---------------| ------------|-------------| ------------|
-|                | PK          |             |             |
-| datatype       | varchar(50) | varchar(20) | varchar(10) |
-| NULL           | not null    |             |             |
-| Auto_increment | true        |             |             |
+|                | id          | password    | name        | job         |
+| ---------------| ------------|-------------|-------------|-------------|
+|                | PK          |             |             |             |
+| datatype       | varchar(50) | varchar(20) | varchar(10) | varchar(10) |
+| NULL           | not null    |             |             |             |
+| Auto_increment | true        |             |             |             |
 
 ## Menu
 |                | name        | price       | Shop_id                       |
